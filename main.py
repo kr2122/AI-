@@ -23,7 +23,7 @@ app.add_middleware(
 client = ChatOpenAI(
     model="DeepSeek-R1",  # 聊天模型名称（正确）
     temperature=0,          # 生成随机性，0表示确定性最高
-    api_key="sk-5hmjTgNvEwpzxliLy8Ub6SBkjdt5GkotJUcr9Y8HoW8CQ7bX",
+    api_key="YOUR_API_KEY",
     base_url="https://api2.aigcbest.top/v1"
 )
 # ========== 4. 数据模型 ==========
